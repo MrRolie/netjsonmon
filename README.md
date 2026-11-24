@@ -8,6 +8,10 @@
 
 It is built for developers and data engineers who need to inspect network APIs, persist captures, and quickly find useful data endpoints.
 
+Many websites load their data from JSON endpoints that the page never shows you. `netjsonmon` records the JSON traffic while a real browser loads a page, then scores each endpoint by how often it is called, how large its responses are, and how consistent their structure is, so the endpoints most likely to carry real data come first.
+
+Use it only on sites you are authorised to inspect, and respect their terms of use.
+
 ![netjsonmon welcome banner](docs/assets/welcome-banner.png)
 
 ## Install
